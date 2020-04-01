@@ -1,6 +1,8 @@
 # Documentation :
 
-## POST : /bilemo/login
+## Login : 
+
+### POST : /bilemo/login
    Send "username" and "password" in json format for login to API and receive your own token.
    example : 
 {
@@ -8,10 +10,50 @@
 	"password":"testtest"
 }
 
-## GET : /bilemo/products
+## Products : 
+
+### GET : /bilemo/products?page={id}
    Returned list of all products.
    params : 
-      number of page : 
+      id of page : 
          default value : ?page=1
 
 
+### GET : /bilemo/products/{id}
+   Returns product details
+   params :
+      id of products.
+
+## Users : 
+
+### GET : /bilemo/users?page={id}
+   Returned list of all users.
+   params : 
+      id of page : 
+         default value : ?page=1
+
+
+### POST : /bilemo/users
+   Send "name", "firstname", "email", "number", "street", "postalCode", "city" and "tel" in json format for add a user.
+   example : 
+{
+	"name":"TEST",
+	"firstname":"test",
+        "email":"test@test.com",
+        "number":"55",
+        "street":"street",
+        "postalCode":"55555",
+        "city":"city",
+        "tel":"0123456789"
+}
+
+
+### GET : /bilemo/users/{usersid}
+   View details of a user.
+   params : 
+      id of user.
+
+### DELETE : /bilemo/users/{usersid}
+   Delete a specific user.
+   params : 
+      id of user.
