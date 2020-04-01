@@ -2,11 +2,16 @@
 
 ## POST : /bilemo/login
    Send "username" and "password" in json format for login to API and receive your own token.
+   example : 
+{
+	"username":"test@test.com",
+	"password":"testtest"
+}
 
 ## GET : /bilemo/products
-Returned list of all products.
-params : 
-   number of page : 
-      `default value : ?page=1`
+   Returned list of all products.
+   params : 
+      number of page : 
+         default value : ?page=1
 
 
